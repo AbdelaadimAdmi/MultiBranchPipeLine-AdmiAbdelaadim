@@ -42,7 +42,8 @@ Voir [docs/rapport.md](docs/rapport.md) pour l’objectif, la configuration et l
 
 ## Captures Jenkins
 
-Ajouter ici les captures réelles après le premier build Jenkins, puis les référencer dans ce README, par exemple :
+<img width="1523" height="186" alt="image" src="https://github.com/user-attachments/assets/9be97197-ddcd-46cb-bab1-200b7edb4717" />
+
 
 ```markdown
 ![Build réussi sur main](captures/main-build.png)
