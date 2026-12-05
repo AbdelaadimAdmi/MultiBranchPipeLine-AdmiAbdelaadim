@@ -43,11 +43,3 @@ Voir [docs/rapport.md](docs/rapport.md) pour l’objectif, la configuration et l
 ## Captures Jenkins
 
 <img width="1523" height="186" alt="image" src="https://github.com/user-attachments/assets/9be97197-ddcd-46cb-bab1-200b7edb4717" />
-
-
-```markdown
-![Build réussi sur main](captures/main-build.png)
-![Découverte des branches](captures/branch-scan.png)
-```
-
-Les captures ne sont pas incluses tant que Jenkins n’a pas été exécuté.
