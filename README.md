@@ -34,12 +34,6 @@ Le wrapper télécharge Maven au premier lancement si nécessaire. Variante sans
 5. Lancer **Scan Multibranch Pipeline Now**. Jenkins crée un job pour chaque branche contenant un Jenkinsfile.
 6. Pour les builds à chaque push, exposer Jenkins via HTTPS (par exemple avec ngrok), puis configurer dans GitHub un webhook vers `https://<hote-jenkins>/github-webhook/`, événement **Just the push event**. Installer le plugin Jenkins **GitHub** et vérifier les logs système.
 
-> Un webhook public nécessite une URL HTTPS joignable et une configuration de sécurité appropriée. Ne commitez jamais de token ngrok ni d’identifiants Jenkins.
-
-## Rapport
-
-Voir [docs/rapport.md](docs/rapport.md) pour l’objectif, la configuration et les résultats attendus.
-
 ## Captures Jenkins
 
 <img width="1523" height="186" alt="image" src="https://github.com/user-attachments/assets/9be97197-ddcd-46cb-bab1-200b7edb4717" />
