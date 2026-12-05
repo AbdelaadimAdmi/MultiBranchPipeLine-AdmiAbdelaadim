@@ -40,4 +40,10 @@ Rapport est dans /docs
 
 ## Captures Jenkins
 
-<img width="1523" height="186" alt="image" src="https://github.com/user-attachments/assets/9be97197-ddcd-46cb-bab1-200b7edb4717" />
+<img width="1328" height="101" alt="image" src="https://github.com/user-attachments/assets/fb9c7b0c-9284-42b4-8c14-c80fc0e15fd2" />
+
+<img width="777" height="340" alt="image" src="https://github.com/user-attachments/assets/829d3947-eb3e-411d-9f98-1a472b1c65a7" />
+
+<img width="781" height="520" alt="image" src="https://github.com/user-attachments/assets/b491dbce-a8c7-4a69-bae2-ac6d9d9eddf4" />
+
+
