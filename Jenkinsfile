@@ -11,7 +11,13 @@ pipeline {
         }
         stage('Compile and test') {
             steps {
-                isUnix() ? sh('./mvnw') : bat('mvnw.cmd')
+                script {
+                    if (isUnix()) {
+                        sh './mvnw'
+                    } else {
+                        bat 'mvnw.cmd'
+                    }
+                }
             }
         }
     }
